@@ -16,9 +16,9 @@ Ispisati druge UML dijagrame i DTL dijagram
 
 **Mateja Trtica, 1111/2020**
 
-**Urađeno za ovaj zadatak:**
+Urađeno za ovaj zadatak: Opisani slučajevi upotrebe za ucenike i nacrtan dijagram
 
-**Planirano za naredni zadatak:**
+Planirano za naredni zadatak: Ispisati druge UML dijagrame i DTL dijagram
 
 **Lazar Ristić, 1093/2022**
 
