@@ -22,7 +22,7 @@ Planirano za naredni zadatak: Ispisati druge UML dijagrame i DTL dijagram
 
 **Lazar Ristić, 1093/2022**
 
-**Urađeno za ovaj zadatak**: Opisani slučajevi upotrebe za korsinika Administrator i nacrtan dijagram
+**Urađeno za ovaj zadatak**: Opisani svi slučajevi upotrebe za korsinika Administrator i nacrtan dijagram
 
 **Planirano za naredni zadatak**: Iscrtati UML dijagrame i DTL dijagram
 
