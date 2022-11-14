@@ -9,8 +9,10 @@ Sistematizacija urađenog, uočavanje i opisivanje dodatnih slučajeva upotrebe,
 **Jovan Marković, 1092/2022**
 
 **Urađeno za ovaj zadatak:**
+Napisani dijagrami slučajeva upotrebe za direktora
 
 **Planirano za naredni zadatak:**
+Ispisati druge UML dijagrame i DTL dijagram
 
 **Mateja Trtica, 1111/2020**
 
