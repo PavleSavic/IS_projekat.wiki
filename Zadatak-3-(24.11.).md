@@ -13,5 +13,6 @@ Planirano za naredni zadatak: Završetak rada na UML, BPMN i DFD dijagramima i d
 **Lazar Ristić, 1093/2022**
 
 Urađeno za ovaj zadatak: Napisan BPMN dijagram za administratora i prepravljen dijagram upotrebe iz više u jedan
+
 Planirano za naredni zadatak: UML, BPMN i DFD dijagrami
 
