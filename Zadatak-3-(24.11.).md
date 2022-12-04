@@ -2,7 +2,7 @@
 
 Urađeno za ovaj zadatak: Napisani DFD i BPMN dijagrami za dodavanje novog nastavnika u sistem
 
-Planirano za naredni zadatak: Dogovaranje oko modela baze podataka
+Planirano za naredni zadatak: Rad na modelu klasa
 
 **Pavle Savić, 1075/2022**
 
